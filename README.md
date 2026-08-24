@@ -120,7 +120,7 @@ PakePlus is an MIT-licensed open source project with its ongoing development mad
 
 ## Getting Started
 
-1. Download the app from the release page：https://github.com/Sjj1024/PakePlus/releases,  
+1. Download the app from the release page,  
    double-click to install, and run the app. or visit web:
 
 <a href="https://pakeplus.pages.dev" target="_blank">PacBao Web</a>
